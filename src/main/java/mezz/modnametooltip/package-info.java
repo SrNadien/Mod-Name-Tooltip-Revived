@@ -1,0 +1,6 @@
+@ParametersAreNonnullByDefault
+@FieldsAreNonnullByDefault
+@MethodsReturnNonnullByDefault
+package mezz.modnametooltip;
+
+import javax.annotation.ParametersAreNonnullByDefault;
